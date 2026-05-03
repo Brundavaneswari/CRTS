@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+  <title id="title">CRTS Level 2 Data Flow Diagram</title>
+  <desc id="desc">Simple black and white level 2 data flow diagram for the Complaint Registration and Tracking System in textbook format.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .box { fill: none; stroke: #000000; stroke-width: 2.5; }
+      .process { fill: none; stroke: #000000; stroke-width: 2.5; }
+      .title { font: 700 22px Arial, Helvetica, sans-serif; fill: #000000; }
+      .head { font: 700 18px Arial, Helvetica, sans-serif; fill: #000000; }
+      .text { font: 400 17px Arial, Helvetica, sans-serif; fill: #000000; }
+      .small {
+        font: 400 14px Arial, Helvetica, sans-serif;
+        fill: #000000;
+        stroke: #ffffff;
+        stroke-width: 8;
+        paint-order: stroke fill;
+        stroke-linejoin: round;
+      }
+      .flow { stroke: #000000; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1400" height="980"/>
+
+  <rect class="box" x="90" y="120" width="170" height="90"/>
+  <text class="head" x="175" y="174" text-anchor="middle">User</text>
+
+  <rect class="box" x="90" y="410" width="170" height="90"/>
+  <text class="head" x="175" y="464" text-anchor="middle">Admin</text>
+
+  <rect class="box" x="90" y="700" width="170" height="90"/>
+  <text class="head" x="175" y="754" text-anchor="middle">Staff</text>
+
+  <circle class="process" cx="560" cy="220" r="105"/>
+  <text class="head" x="560" y="182" text-anchor="middle">2.1</text>
+  <text class="head" x="560" y="216" text-anchor="middle">Complaint</text>
+  <text class="head" x="560" y="246" text-anchor="middle">Input</text>
+  <text class="head" x="560" y="276" text-anchor="middle">Collection</text>
+
+  <rect class="box" x="440" y="420" width="240" height="140"/>
+  <text class="head" x="560" y="462" text-anchor="middle">2.2</text>
+  <text class="head" x="560" y="496" text-anchor="middle">Validation</text>
+  <text class="head" x="560" y="526" text-anchor="middle">&amp; Storage</text>
+
+  <circle class="process" cx="560" cy="760" r="110"/>
+  <text class="head" x="560" y="722" text-anchor="middle">2.3</text>
+  <text class="head" x="560" y="756" text-anchor="middle">Assignment</text>
+  <text class="head" x="560" y="786" text-anchor="middle">&amp; Status</text>
+  <text class="head" x="560" y="816" text-anchor="middle">Tracking</text>
+
+  <rect class="box" x="980" y="200" width="220" height="100"/>
+  <text class="head" x="1090" y="242" text-anchor="middle">D1 Account</text>
+  <text class="head" x="1090" y="272" text-anchor="middle">Data</text>
+
+  <rect class="box" x="980" y="430" width="220" height="100"/>
+  <text class="head" x="1090" y="472" text-anchor="middle">D2 Complaint</text>
+  <text class="head" x="1090" y="502" text-anchor="middle">Records</text>
+
+  <rect class="box" x="980" y="690" width="220" height="110"/>
+  <text class="head" x="1090" y="732" text-anchor="middle">D3 Updates /</text>
+  <text class="head" x="1090" y="762" text-anchor="middle">Feedback</text>
+
+  <path class="flow" d="M260 165 L455 165"/>
+  <text class="small" x="356" y="148" text-anchor="middle">complaint data</text>
+
+  <path class="flow" d="M560 325 L560 420"/>
+  <text class="small" x="648" y="380">input data</text>
+
+  <path class="flow" d="M260 455 L440 455"/>
+  <text class="small" x="350" y="438" text-anchor="middle">verify / review</text>
+
+  <path class="flow" d="M680 470 L980 470"/>
+  <text class="small" x="830" y="453" text-anchor="middle">save complaint</text>
+
+  <path class="flow" d="M560 560 L560 650"/>
+  <text class="small" x="684" y="610">send for action</text>
+
+  <path class="flow" d="M260 745 L450 745"/>
+  <text class="small" x="355" y="728" text-anchor="middle">status update</text>
+
+  <path class="flow" d="M670 730 L980 730"/>
+  <text class="small" x="825" y="713" text-anchor="middle">store update</text>
+
+  <path class="flow" d="M980 245 L665 245"/>
+  <text class="small" x="822" y="268" text-anchor="middle">user details</text>
+
+  <path class="flow" d="M980 505 L690 505"/>
+  <text class="small" x="835" y="528" text-anchor="middle">complaint record</text>
+
+  <path class="flow" d="M980 770 L675 770"/>
+  <text class="small" x="828" y="793" text-anchor="middle">history</text>
+
+  <path class="flow" d="M450 790 L260 790"/>
+  <text class="small" x="355" y="813" text-anchor="middle">assigned work</text>
+
+  <path class="flow" d="M560 870 L560 930 L40 930 L40 165 L90 165"/>
+  <text class="small" x="320" y="913" text-anchor="middle">final status</text>
+</svg>

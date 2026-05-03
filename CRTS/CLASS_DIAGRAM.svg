@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">CRTS Class Diagram</title>
+  <desc id="desc">Clean UML style class diagram for the Complaint Registration and Tracking System.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .cls { fill: none; stroke: #000000; stroke-width: 2.2; }
+      .line { stroke: #000000; stroke-width: 2.1; fill: none; }
+      .dash { stroke: #000000; stroke-width: 2.1; fill: none; stroke-dasharray: 7 5; }
+      .name { font: 700 21px Arial, Helvetica, sans-serif; fill: #000000; }
+      .attr { font: 400 17px Arial, Helvetica, sans-serif; fill: #000000; }
+      .op { font: 400 17px Arial, Helvetica, sans-serif; fill: #000000; }
+    </style>
+    <marker id="triangle" markerWidth="14" markerHeight="14" refX="7" refY="7" orient="auto">
+      <path d="M0,7 L14,0 L14,14 z" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1100"/>
+
+  <!-- Account -->
+  <rect class="cls" x="580" y="10" width="320" height="230"/>
+  <line class="line" x1="580" y1="58" x2="900" y2="58"/>
+  <line class="line" x1="580" y1="146" x2="900" y2="146"/>
+  <text class="name" x="740" y="42" text-anchor="middle">Account</text>
+  <text class="attr" x="596" y="88">-id</text>
+  <text class="attr" x="596" y="112">-name</text>
+  <text class="attr" x="596" y="136">-email</text>
+  <text class="op" x="596" y="174">+login()</text>
+  <text class="op" x="596" y="198">+logout()</text>
+  <text class="op" x="596" y="222">+updateProfile()</text>
+
+  <!-- User -->
+  <rect class="cls" x="140" y="280" width="280" height="170"/>
+  <line class="line" x1="140" y1="322" x2="420" y2="322"/>
+  <line class="line" x1="140" y1="382" x2="420" y2="382"/>
+  <text class="name" x="280" y="308" text-anchor="middle">User</text>
+  <text class="attr" x="156" y="348">-userId</text>
+  <text class="attr" x="156" y="368">-phone</text>
+  <text class="op" x="156" y="406">+register()</text>
+  <text class="op" x="156" y="426">+submitComplaint()</text>
+  <text class="op" x="156" y="446">+trackComplaint()</text>
+
+  <!-- Admin -->
+  <rect class="cls" x="660" y="280" width="280" height="170"/>
+  <line class="line" x1="660" y1="322" x2="940" y2="322"/>
+  <line class="line" x1="660" y1="382" x2="940" y2="382"/>
+  <text class="name" x="800" y="308" text-anchor="middle">Admin</text>
+  <text class="attr" x="676" y="348">-adminId</text>
+  <text class="attr" x="676" y="368">-role</text>
+  <text class="op" x="676" y="406">+assignComplaint()</text>
+  <text class="op" x="676" y="426">+manageUsers()</text>
+  <text class="op" x="676" y="446">+viewReports()</text>
+
+  <!-- Staff -->
+  <rect class="cls" x="1180" y="280" width="280" height="170"/>
+  <line class="line" x1="1180" y1="322" x2="1460" y2="322"/>
+  <line class="line" x1="1180" y1="382" x2="1460" y2="382"/>
+  <text class="name" x="1320" y="308" text-anchor="middle">Staff</text>
+  <text class="attr" x="1196" y="348">-staffId</text>
+  <text class="attr" x="1196" y="368">-department</text>
+  <text class="op" x="1196" y="406">+viewAssigned()</text>
+  <text class="op" x="1196" y="426">+updateStatus()</text>
+  <text class="op" x="1196" y="446">+addResolution()</text>
+
+  <!-- Complaint -->
+  <rect class="cls" x="620" y="540" width="360" height="270"/>
+  <line class="line" x1="620" y1="588" x2="980" y2="588"/>
+  <line class="line" x1="620" y1="708" x2="980" y2="708"/>
+  <text class="name" x="800" y="572" text-anchor="middle">Complaint</text>
+  <text class="attr" x="636" y="626">-complaintId</text>
+  <text class="attr" x="636" y="650">-title</text>
+  <text class="attr" x="636" y="674">-description</text>
+  <text class="attr" x="636" y="698">-location</text>
+  <text class="op" x="636" y="742">+createComplaint()</text>
+  <text class="op" x="636" y="766">+assignStaff()</text>
+  <text class="op" x="636" y="790">+updateStatus()</text>
+
+  <!-- Left side supporting classes -->
+  <rect class="cls" x="80" y="600" width="360" height="170"/>
+  <line class="line" x1="80" y1="648" x2="440" y2="648"/>
+  <line class="line" x1="80" y1="712" x2="440" y2="712"/>
+  <text class="name" x="260" y="632" text-anchor="middle">ComplaintCategory</text>
+  <text class="attr" x="96" y="682">-categoryId</text>
+  <text class="attr" x="96" y="706">-categoryName</text>
+  <text class="op" x="96" y="744">+getCategory()</text>
+
+  <rect class="cls" x="80" y="810" width="360" height="170"/>
+  <line class="line" x1="80" y1="858" x2="440" y2="858"/>
+  <line class="line" x1="80" y1="922" x2="440" y2="922"/>
+  <text class="name" x="260" y="842" text-anchor="middle">PriorityLevel</text>
+  <text class="attr" x="96" y="892">-priorityId</text>
+  <text class="attr" x="96" y="916">-priorityName</text>
+  <text class="op" x="96" y="954">+getPriority()</text>
+
+  <!-- Right side supporting classes -->
+  <rect class="cls" x="1170" y="560" width="360" height="170"/>
+  <line class="line" x1="1170" y1="608" x2="1530" y2="608"/>
+  <line class="line" x1="1170" y1="672" x2="1530" y2="672"/>
+  <text class="name" x="1350" y="592" text-anchor="middle">ComplaintStatus</text>
+  <text class="attr" x="1186" y="642">-statusId</text>
+  <text class="attr" x="1186" y="666">-statusName</text>
+  <text class="op" x="1186" y="704">+getStatus()</text>
+
+  <rect class="cls" x="1170" y="810" width="360" height="180"/>
+  <line class="line" x1="1170" y1="858" x2="1530" y2="858"/>
+  <line class="line" x1="1170" y1="922" x2="1530" y2="922"/>
+  <text class="name" x="1350" y="842" text-anchor="middle">ComplaintUpdate</text>
+  <text class="attr" x="1186" y="892">-updateId</text>
+  <text class="attr" x="1186" y="916">-notes</text>
+  <text class="op" x="1186" y="954">+addUpdate()</text>
+  <text class="op" x="1186" y="978">+viewHistory()</text>
+
+  <!-- Bottom classes -->
+  <rect class="cls" x="610" y="860" width="300" height="170"/>
+  <line class="line" x1="610" y1="908" x2="910" y2="908"/>
+  <line class="line" x1="610" y1="972" x2="910" y2="972"/>
+  <text class="name" x="760" y="892" text-anchor="middle">Feedback</text>
+  <text class="attr" x="626" y="942">-rating</text>
+  <text class="attr" x="626" y="966">-feedbackText</text>
+  <text class="op" x="626" y="1004">+submitFeedback()</text>
+
+  <rect class="cls" x="980" y="20" width="320" height="180"/>
+  <line class="line" x1="980" y1="68" x2="1300" y2="68"/>
+  <line class="line" x1="980" y1="134" x2="1300" y2="134"/>
+  <text class="name" x="1140" y="52" text-anchor="middle">Notification</text>
+  <text class="attr" x="996" y="102">-notificationId</text>
+  <text class="attr" x="996" y="126">-message</text>
+  <text class="op" x="996" y="164">+createNotification()</text>
+  <text class="op" x="996" y="188">+markAsRead()</text>
+
+  <!-- Inheritance -->
+  <path class="line" d="M280 280 L280 250"/>
+  <path class="line" d="M800 280 L800 250"/>
+  <path class="line" d="M1320 280 L1320 250"/>
+  <path class="line" d="M280 250 L728 250"/>
+  <path class="line" d="M752 250 L1320 250"/>
+  <polygon points="728,250 752,250 740,240" fill="#ffffff" stroke="#000000" stroke-width="2.1"/>
+
+  <!-- Associations -->
+  <path class="line" d="M420 365 L590 365 L590 630 L620 630"/>
+  <path class="line" d="M800 450 L800 540"/>
+  <path class="line" d="M1180 365 L1010 365 L1010 650 L980 650"/>
+  <path class="line" d="M440 685 L560 685 L560 650 L620 650"/>
+  <path class="line" d="M440 895 L580 895 L580 680 L620 680"/>
+  <path class="line" d="M980 640 L1170 640"/>
+  <path class="line" d="M980 740 L1080 740 L1080 900 L1170 900"/>
+  <path class="line" d="M800 810 L800 835 L760 835 L760 860"/>
+
+  <!-- Dependency lines -->
+  <path class="dash" d="M940 340 L960 340 L960 110 L980 110"/>
+  <path class="dash" d="M1350 560 L1510 560 L1510 220 L1260 220 L1260 200"/>
+  <path class="dash" d="M760 1030 L760 1040 L1540 1040 L1540 220 L1260 220 L1260 200"/>
+</svg>

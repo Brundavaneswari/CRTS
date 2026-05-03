@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 1500 1000" role="img" aria-labelledby="title desc">
+  <title id="title">CRTS Level 1 Data Flow Diagram</title>
+  <desc id="desc">Simple black and white level 1 data flow diagram for the Complaint Registration and Tracking System with clean non-overlapping connections.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .box { fill: none; stroke: #000000; stroke-width: 2.5; }
+      .process { fill: none; stroke: #000000; stroke-width: 2.5; }
+      .title { font: 700 20px Arial, Helvetica, sans-serif; fill: #000000; }
+      .head { font: 700 18px Arial, Helvetica, sans-serif; fill: #000000; }
+      .text { font: 400 17px Arial, Helvetica, sans-serif; fill: #000000; }
+      .label {
+        font: 400 14px Arial, Helvetica, sans-serif;
+        fill: #000000;
+        stroke: #ffffff;
+        stroke-width: 8;
+        paint-order: stroke fill;
+        stroke-linejoin: round;
+      }
+      .flow { stroke: #000000; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1500" height="1000"/>
+
+  <rect class="box" x="60" y="130" width="190" height="80"/>
+  <text class="head" x="155" y="178" text-anchor="middle">User</text>
+
+  <rect class="box" x="60" y="450" width="190" height="80"/>
+  <text class="head" x="155" y="498" text-anchor="middle">Admin</text>
+
+  <rect class="box" x="60" y="770" width="190" height="80"/>
+  <text class="head" x="155" y="818" text-anchor="middle">Staff</text>
+
+  <circle class="process" cx="500" cy="170" r="95"/>
+  <text class="head" x="500" y="142" text-anchor="middle">1.0</text>
+  <text class="head" x="500" y="176" text-anchor="middle">Authentication</text>
+  <text class="head" x="500" y="206" text-anchor="middle">&amp; Profile</text>
+  <text class="head" x="500" y="236" text-anchor="middle">Management</text>
+
+  <circle class="process" cx="500" cy="490" r="110"/>
+  <text class="head" x="500" y="448" text-anchor="middle">2.0</text>
+  <text class="head" x="500" y="482" text-anchor="middle">Complaint</text>
+  <text class="head" x="500" y="512" text-anchor="middle">Registration</text>
+  <text class="head" x="500" y="542" text-anchor="middle">&amp; Tracking</text>
+
+  <circle class="process" cx="500" cy="810" r="115"/>
+  <text class="head" x="500" y="764" text-anchor="middle">3.0</text>
+  <text class="head" x="500" y="796" text-anchor="middle">Complaint</text>
+  <text class="head" x="500" y="826" text-anchor="middle">Assignment</text>
+  <text class="head" x="500" y="856" text-anchor="middle">&amp; Status</text>
+  <text class="head" x="500" y="886" text-anchor="middle">Update</text>
+
+  <circle class="process" cx="980" cy="490" r="115"/>
+  <text class="head" x="980" y="446" text-anchor="middle">4.0</text>
+  <text class="head" x="980" y="480" text-anchor="middle">Notifications,</text>
+  <text class="head" x="980" y="510" text-anchor="middle">Feedback</text>
+  <text class="head" x="980" y="540" text-anchor="middle">&amp; Reports</text>
+
+  <rect class="box" x="1260" y="120" width="200" height="90"/>
+  <text class="head" x="1360" y="158" text-anchor="middle">D1 Users /</text>
+  <text class="head" x="1360" y="188" text-anchor="middle">Admins / Staff</text>
+
+  <rect class="box" x="1260" y="440" width="200" height="90"/>
+  <text class="head" x="1360" y="478" text-anchor="middle">D2 Complaints</text>
+  <text class="head" x="1360" y="508" text-anchor="middle">Database</text>
+
+  <rect class="box" x="1260" y="760" width="200" height="100"/>
+  <text class="head" x="1360" y="798" text-anchor="middle">D3 Updates /</text>
+  <text class="head" x="1360" y="828" text-anchor="middle">Notifications /</text>
+  <text class="head" x="1360" y="858" text-anchor="middle">Feedback</text>
+
+  <path class="flow" d="M250 175 L405 175"/>
+  <text class="label" x="328" y="194" text-anchor="middle">login data</text>
+
+  <path class="flow" d="M405 145 L250 145"/>
+  <text class="label" x="328" y="124" text-anchor="middle">auth result</text>
+
+  <path class="flow" d="M595 155 L1260 155"/>
+  <text class="label" x="930" y="134" text-anchor="middle">account data</text>
+
+  <path class="flow" d="M1260 190 L595 190"/>
+  <text class="label" x="930" y="218" text-anchor="middle">stored users</text>
+
+  <path class="flow" d="M500 265 L500 380"/>
+  <text class="label" x="590" y="330">session data</text>
+
+  <path class="flow" d="M250 485 L390 485"/>
+  <text class="label" x="320" y="462" text-anchor="middle">complaint input</text>
+
+  <path class="flow" d="M390 525 L250 525"/>
+  <text class="label" x="320" y="554" text-anchor="middle">status info</text>
+
+  <path class="flow" d="M610 450 L1260 450"/>
+  <text class="label" x="935" y="426" text-anchor="middle">complaints</text>
+
+  <path class="flow" d="M610 490 L865 490"/>
+  <text class="label" x="738" y="466" text-anchor="middle">alerts / feedback</text>
+
+  <path class="flow" d="M1095 470 L1260 470"/>
+  <text class="label" x="1178" y="438" text-anchor="middle">report request</text>
+
+  <path class="flow" d="M1260 505 L1095 505"/>
+  <text class="label" x="1178" y="534" text-anchor="middle">report data</text>
+
+  <path class="flow" d="M865 545 L250 545"/>
+  <text class="label" x="620" y="592" text-anchor="middle">reports / alerts</text>
+
+  <path class="flow" d="M500 600 L500 695"/>
+  <text class="label" x="640" y="652">for assignment</text>
+
+  <path class="flow" d="M250 805 L385 805"/>
+  <text class="label" x="318" y="782" text-anchor="middle">status update</text>
+
+  <path class="flow" d="M385 845 L250 845"/>
+  <text class="label" x="318" y="874" text-anchor="middle">assigned work</text>
+
+  <path class="flow" d="M615 785 L1260 785"/>
+  <text class="label" x="938" y="762" text-anchor="middle">updates / feedback</text>
+
+  <path class="flow" d="M1090 580 L1090 730 L250 730"/>
+  <text class="label" x="760" y="706" text-anchor="middle">final result</text>
+</svg>

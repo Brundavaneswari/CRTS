@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
+  <title id="title">CRTS System Architecture Diagram Simple</title>
+  <desc id="desc">Simple black and white architecture diagram for the Complaint Registration and Tracking System.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .box { fill: none; stroke: #000000; stroke-width: 2.5; }
+      .txt1 { font: 700 20px Arial, Helvetica, sans-serif; fill: #000000; }
+      .txt2 { font: 400 18px Arial, Helvetica, sans-serif; fill: #000000; }
+      .txt3 { font: 400 16px Arial, Helvetica, sans-serif; fill: #000000; }
+      .arrow { stroke: #000000; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .double { stroke: #000000; stroke-width: 2.5; fill: none; marker-start: url(#arrowBack); marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+    <marker id="arrowBack" markerWidth="10" markerHeight="10" refX="2" refY="5" orient="auto">
+      <path d="M10,0 L0,5 L10,10 z" fill="#000000"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1200" height="980"/>
+
+  <rect class="box" x="390" y="50" width="420" height="150"/>
+  <text class="txt1" x="600" y="92" text-anchor="middle">Frontend Layer (View)</text>
+  <text class="txt2" x="600" y="128" text-anchor="middle">HTML</text>
+  <text class="txt2" x="600" y="158" text-anchor="middle">CSS</text>
+  <text class="txt2" x="600" y="188" text-anchor="middle">Bootstrap / JavaScript</text>
+
+  <rect class="box" x="390" y="290" width="420" height="190"/>
+  <text class="txt1" x="600" y="332" text-anchor="middle">Backend Layer</text>
+  <text class="txt1" x="600" y="360" text-anchor="middle">(Controller)</text>
+  <text class="txt2" x="600" y="398" text-anchor="middle">PHP</text>
+  <text class="txt2" x="600" y="430" text-anchor="middle">index.php</text>
+  <text class="txt2" x="600" y="462" text-anchor="middle">config/functions.php</text>
+
+  <rect class="box" x="390" y="550" width="420" height="170"/>
+  <text class="txt1" x="600" y="592" text-anchor="middle">Data Storage Layer</text>
+  <text class="txt2" x="600" y="632" text-anchor="middle">PDO</text>
+  <text class="txt2" x="600" y="662" text-anchor="middle">MySQL / MariaDB</text>
+  <text class="txt2" x="600" y="692" text-anchor="middle">crts_db</text>
+
+  <rect class="box" x="390" y="810" width="420" height="110"/>
+  <text class="txt1" x="600" y="852" text-anchor="middle">Deployment Environment</text>
+  <text class="txt2" x="600" y="885" text-anchor="middle">XAMPP / Localhost</text>
+
+  <rect class="box" x="70" y="345" width="170" height="70"/>
+  <text class="txt2" x="155" y="388" text-anchor="middle">Admin</text>
+
+  <rect class="box" x="70" y="615" width="170" height="70"/>
+  <text class="txt2" x="155" y="658" text-anchor="middle">User</text>
+
+  <rect class="box" x="960" y="615" width="170" height="70"/>
+  <text class="txt2" x="1045" y="658" text-anchor="middle">Staff</text>
+
+  <path class="double" d="M600 200 L600 290"/>
+  <path class="double" d="M600 480 L600 550"/>
+  <path class="double" d="M600 720 L600 810"/>
+
+  <path class="double" d="M240 380 L390 380"/>
+  <path class="arrow" d="M240 650 L390 635"/>
+  <path class="arrow" d="M960 650 L810 635"/>
+</svg>

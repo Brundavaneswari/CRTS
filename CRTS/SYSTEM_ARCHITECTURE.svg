@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+  <title id="title">CRTS System Architecture Diagram</title>
+  <desc id="desc">Architecture diagram for the Complaint Registration and Tracking System showing users, frontend, PHP application layer, data access, MySQL database, and XAMPP deployment environment.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #0f172a; stroke-width: 3; rx: 20; ry: 20; }
+      .side { fill: #eff6ff; stroke: #1d4ed8; stroke-width: 3; rx: 18; ry: 18; }
+      .env { fill: #fef3c7; stroke: #b45309; stroke-width: 3; rx: 18; ry: 18; }
+      .db { fill: #ecfeff; stroke: #0f766e; stroke-width: 3; rx: 18; ry: 18; }
+      .title { font: 700 24px 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+      .heading { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+      .text { font: 500 15px 'Segoe UI', Arial, sans-serif; fill: #334155; }
+      .small { font: 500 14px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .arrow { stroke: #334155; stroke-width: 3.5; fill: none; marker-end: url(#arrow); }
+      .line { stroke: #64748b; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .double-a { stroke: #334155; stroke-width: 3.5; fill: none; marker-start: url(#arrowBack); marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowBack" markerWidth="12" markerHeight="12" refX="2" refY="6" orient="auto">
+      <path d="M12,0 L0,6 L12,12 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1400" height="980"/>
+
+  <text class="title" x="700" y="60" text-anchor="middle">Complaint Registration and Tracking System (CRTS)</text>
+  <text class="small" x="700" y="88" text-anchor="middle">System Architecture Diagram</text>
+
+  <rect class="side" x="90" y="285" width="180" height="90"/>
+  <text class="heading" x="180" y="338" text-anchor="middle">Users</text>
+
+  <rect class="side" x="90" y="465" width="180" height="90"/>
+  <text class="heading" x="180" y="518" text-anchor="middle">Admin</text>
+
+  <rect class="side" x="90" y="645" width="180" height="90"/>
+  <text class="heading" x="180" y="698" text-anchor="middle">Staff</text>
+
+  <rect class="panel" x="450" y="130" width="500" height="150"/>
+  <text class="heading" x="700" y="175" text-anchor="middle">Frontend Layer (View)</text>
+  <text class="text" x="700" y="212" text-anchor="middle">HTML</text>
+  <text class="text" x="700" y="240" text-anchor="middle">CSS</text>
+  <text class="text" x="700" y="268" text-anchor="middle">Bootstrap and JavaScript</text>
+
+  <rect class="panel" x="450" y="340" width="500" height="180"/>
+  <text class="heading" x="700" y="385" text-anchor="middle">Application Layer (Controller and Logic)</text>
+  <text class="text" x="700" y="422" text-anchor="middle">PHP</text>
+  <text class="text" x="700" y="450" text-anchor="middle">index.php Router</text>
+  <text class="text" x="700" y="478" text-anchor="middle">config/config.php</text>
+  <text class="text" x="700" y="506" text-anchor="middle">config/functions.php</text>
+
+  <rect class="panel" x="450" y="580" width="500" height="130"/>
+  <text class="heading" x="700" y="625" text-anchor="middle">Data Access Layer</text>
+  <text class="text" x="700" y="662" text-anchor="middle">PDO Database Access</text>
+  <text class="text" x="700" y="690" text-anchor="middle">config/database.php</text>
+
+  <rect class="db" x="450" y="770" width="500" height="120"/>
+  <text class="heading" x="700" y="815" text-anchor="middle">Database Layer</text>
+  <text class="text" x="700" y="852" text-anchor="middle">MySQL / MariaDB</text>
+  <text class="text" x="700" y="880" text-anchor="middle">crts_db</text>
+
+  <rect class="env" x="1080" y="430" width="240" height="180"/>
+  <text class="heading" x="1200" y="475" text-anchor="middle">Deployment</text>
+  <text class="text" x="1200" y="512" text-anchor="middle">XAMPP</text>
+  <text class="text" x="1200" y="540" text-anchor="middle">Apache + PHP + MySQL</text>
+  <text class="text" x="1200" y="568" text-anchor="middle">localhost / CRTS</text>
+
+  <path class="double-a" d="M700 280 L700 340"/>
+  <path class="double-a" d="M700 520 L700 580"/>
+  <path class="double-a" d="M700 710 L700 770"/>
+
+  <path class="double-a" d="M270 330 L450 330"/>
+  <path class="double-a" d="M270 510 L450 430"/>
+  <path class="double-a" d="M270 690 L450 430"/>
+
+  <path class="double-a" d="M950 430 L1080 430"/>
+  <path class="double-a" d="M950 645 L1080 520"/>
+  <path class="double-a" d="M950 830 L1080 610"/>
+
+  <text class="small" x="970" y="410">Runs on</text>
+  <text class="small" x="960" y="635">Connects through</text>
+  <text class="small" x="965" y="820">Stores data in</text>
+</svg>
